@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --erp-navy: #1E3A5F;
+  --erp-blue: #2563EB;
+  --erp-blue-light: #3B82F6;
+  --erp-bg: #F8FAFC;
+  --erp-card: #FFFFFF;
+  --erp-text: #172033;
+  --erp-text-muted: #64748B;
+  --erp-border: #E2E8F0;
+  --erp-success: #16A34A;
+  --erp-warning: #D97706;
+  --erp-danger: #DC2626;
+  --erp-info: #0284C7;
+}
+
+@theme inline {
+  --font-sans: Inter, "Segoe UI", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--erp-bg);
+  color: var(--erp-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle enterprise scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
